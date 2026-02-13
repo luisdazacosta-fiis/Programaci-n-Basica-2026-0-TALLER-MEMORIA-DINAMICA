@@ -15,7 +15,7 @@ int main() {
         suma += arr[i];
     }
 
-    cout << "Arreglo: ";
+    cout << "\nArreglo: ";
     for(int i=0;i<n;i++) cout << arr[i] << " ";
 
     cout << "\nPromedio: " << (double)suma/n;

@@ -11,12 +11,12 @@ int main() {
     int suma = 0;
 
     for (int i = 0; i < n; i++) {
-        std::cout << "Valor " << i << ": ";
+        std::cout << "Valor " << i + 1 << ": ";
         std::cin >> v[i];
         suma += v[i];
     }
 
-    std::cout << "\nContenido: ";
+    std::cout << "\nArreglo: ";
     for (int x : v) {
         std::cout << x << " ";
     }
